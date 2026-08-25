@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shafalta Coaching Center — HTML & CSS Version</title>
+  <meta name="description" content="Shafalta Coaching Center - Pure HTML and CSS version. Responsive, accessible, SEO-friendly.">
+
+  <!-- Google Fonts + FontAwesome (icons via CSS fonts) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Bootstrap for grid only (optional) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Main CSS (pure) -->
+  <link rel="stylesheet" href="css/style-css-only.css">
+</head>
+<body>
+
+<!-- Toggle (checkbox hack) for dark mode) and navigation toggle -->
+<input type="checkbox" id="cssDarkToggle" aria-hidden="true" hidden>
+<input type="checkbox" id="navToggle" aria-hidden="true" hidden>
+
+<!-- Page wrapper responds to toggle: checked ~ .page -->
+<div class="page">
+
+  <header class="site-header">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a class="brand" href="#home"><span class="logo">SC</span><span class="title">Shafalta Coaching</span></a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <label for="navToggle" class="nav-hamburger" aria-hidden="false"><i class="fa-solid fa-bars"></i></label>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#courses">Courses</a>
+          <a href="#faculty">Faculty</a>
+          <a href="#online">Online Batch</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+          <a class="btn admission" href="#admission">Admission</a>
+          <label for="cssDarkToggle" class="dark-toggle" title="Toggle dark mode"><i class="fa-solid fa-moon"></i></label>
+        </div>
+
+        <div class="social-inline" aria-hidden="false">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container text-center hero-inner">
+        <h1 class="hero-title">Shafalta Coaching Center — Excellence in Education</h1>
+        <p class="subtitle">Delivering rigorous, personalised coaching and proven results for ambitious students.</p>
+        <p class="hero-cta">
+          <a class="btn primary" href="#admission">Enroll Now</a>
+          <a class="btn ghost" href="#contact">Contact Us</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>About Shafalta</h2>
+          <p>Shafalta Coaching Center offers structured, evidence-based tuition with individual learning plans, experienced faculty, and measurable performance tracking to help students excel academically.</p>
+          <ul class="features">
+            <li>10+ Years Experience</li>
+            <li>Affordable Fees</li>
+            <li>Expert Teachers</li>
+            <li>Small Batch Size</li>
+            <li>Personalized Learning</li>
+          </ul>
+        </div>
+        <div class="media-card">
+          <img src="https://via.placeholder.com/800x500?text=Students+Studying" alt="Students studying at Shafalta">
+        </div>
+      </div>
+    </section>
+
+    <section id="stats" class="section stats">
+      <div class="container grid-4 text-center">
+        <div><span class="stat">5000+</span><div class="label">Students</div></div>
+        <div><span class="stat">50+</span><div class="label">Teachers</div></div>
+        <div><span class="stat">95%</span><div class="label">Success Rate</div></div>
+        <div><span class="stat">15+</span><div class="label">Courses</div></div>
+      </div>
+    </section>
+
+    <section id="courses" class="section">
+      <div class="container">
+        <h2>Our Courses</h2>
+        <div class="grid-4 gap-3">
+          <article class="card course">
+            <i class="fa-solid fa-school fa-2x"></i>
+            <h3>Class 6–8</h3>
+            <p>Foundational learning focusing on concepts and confidence building.</p>
+            <a class="btn small" href="#">Learn More</a>
+          </article>
+          <article class="card course">
+            <i class="fa-solid fa-book-open fa-2x"></i>
+            <h3>Class 9–10</h3>
+            <p>Board and competitive exam guidance with regular assessments.</p>
+            <a class="btn small" href="#">Learn More</a>
+          </article>
+          <article class="card course">
+            <i class="fa-solid fa-graduation-cap fa-2x"></i>
+            <h3>Class 11–12</h3>
+            <p>Advanced subject mastery and exam strategy for senior classes.</p>
+            <a class="btn small" href="#">Learn More</a>
+          </article>
+          <article class="card course">
+            <i class="fa-solid fa-atom fa-2x"></i>
+            <h3>JEE</h3>
+            <p>Targeted coaching for JEE Main & Advanced.</p>
+            <a class="btn small" href="#">Learn More</a>
+          </article>
+          <article class="card course">
+            <i class="fa-solid fa-user-doctor fa-2x"></i>
+            <h3>NEET</h3>
+            <p>Comprehensive preparation for medical entrance exams.</p>
+            <a class="btn small" href="#">Learn More</a>
+          </article>
+          <article class="card course">
+            <i class="fa-solid fa-medal fa-2x"></i>
+            <h3>Olympiad</h3>
+            <p>Problem-solving and practice for national level Olympiads.</p>
+            <a class="btn small" href="#">Learn More</a>
+          </article>
+          <article class="card course">
+            <i class="fa-solid fa-laptop-code fa-2x"></i>
+            <h3>Computer Courses</h3>
+            <p>Programming basics to application development.</p>
+            <a class="btn small" href="#">Learn More</a>
+          </article>
+          <article class="card course">
+            <i class="fa-solid fa-comments fa-2x"></i>
+            <h3>Spoken English</h3>
+            <p>Communication skills and confidence building sessions.</p>
+            <a class="btn small" href="#">Learn More</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faculty" class="section bg-muted">
+      <div class="container">
+        <h2>Our Faculty</h2>
+        <div class="grid-3 gap-3">
+          <figure class="card teacher">
+            <img src="https://via.placeholder.com/400x350?text=Rahul+Sharma" alt="Mr Rahul Sharma">
+            <figcaption>
+              <h3>Mr. Rahul Sharma</h3>
+              <p class="meta">M.Sc Mathematics, B.Ed — Mathematics — 10 Years</p>
+            </figcaption>
+          </figure>
+          <figure class="card teacher">
+            <img src="https://via.placeholder.com/400x350?text=Priya+Singh" alt="Mrs Priya Singh">
+            <figcaption>
+              <h3>Mrs. Priya Singh</h3>
+              <p class="meta">M.Sc Physics — Physics — 8 Years</p>
+            </figcaption>
+          </figure>
+          <figure class="card teacher">
+            <img src="https://via.placeholder.com/400x350?text=Amit+Kumar" alt="Mr Amit Kumar">
+            <figcaption>
+              <h3>Mr. Amit Kumar</h3>
+              <p class="meta">M.A English — English — 7 Years</p>
+            </figcaption>
+          </figure>
+          <figure class="card teacher">
+            <img src="https://via.placeholder.com/400x350?text=Neha+Verma" alt="Mrs Neha Verma">
+            <figcaption>
+              <h3>Mrs. Neha Verma</h3>
+              <p class="meta">M.Sc Chemistry — Chemistry — 9 Years</p>
+            </figcaption>
+          </figure>
+          <figure class="card teacher">
+            <img src="https://via.placeholder.com/400x350?text=Sandeep+Mishra" alt="Mr Sandeep Mishra">
+            <figcaption>
+              <h3>Mr. Sandeep Mishra</h3>
+              <p class="meta">M.Sc Biology — Biology — 12 Years</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="online" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>Online Batch</h2>
+          <ul class="features">
+            <li>Live Classes</li>
+            <li>Recorded Videos</li>
+            <li>PDF Notes</li>
+            <li>Weekly Tests</li>
+            <li>Doubt Solving</li>
+            <li>Student Dashboard</li>
+            <li>Attendance Tracking</li>
+            <li>Performance Reports</li>
+          </ul>
+          <a class="btn primary" href="#admission">Join Online Batch</a>
+        </div>
+        <div class="media-card"><img src="https://via.placeholder.com/800x500?text=Online+Batch" alt="Online Batch"></div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section bg-muted">
+      <div class="container">
+        <h2>Gallery</h2>
+        <div class="grid-4 gap-2 gallery">
+          <img src="https://via.placeholder.com/600x400?text=Gallery+1" alt="Gallery 1">
+          <img src="https://via.placeholder.com/600x400?text=Gallery+2" alt="Gallery 2">
+          <img src="https://via.placeholder.com/600x400?text=Gallery+3" alt="Gallery 3">
+          <img src="https://via.placeholder.com/600x400?text=Gallery+4" alt="Gallery 4">
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="container">
+        <h2>Testimonials</h2>
+        <blockquote class="quote">"Shafalta helped me get into my dream college. The teachers are supportive and clear." — <strong>Anjali</strong></blockquote>
+        <blockquote class="quote">"The online classes and notes are excellent for revision anytime." — <strong>Rohit</strong></blockquote>
+      </div>
+    </section>
+
+    <section id="faq" class="section bg-muted">
+      <div class="container">
+        <h2>FAQ</h2>
+        <details open>
+          <summary>What is the class size?</summary>
+          <p>We maintain small batch sizes (10-20) for personalized attention.</p>
+        </details>
+        <details>
+          <summary>Do you offer online classes?</summary>
+          <p>Yes, we provide live classes, recorded sessions and downloadable notes.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>Contact</h2>
+          <p><strong>Address:</strong> 123 Learning Lane, City</p>
+          <p><strong>Phone:</strong> +91 98765 43210</p>
+          <p><strong>Email:</strong> info@shafalta.edu</p>
+        </div>
+        <div>
+          <form class="contact-form" action="#" method="post">
+            <div class="grid-2 gap-1">
+              <input type="text" name="name" placeholder="Full name" required>
+              <input type="email" name="email" placeholder="Email" required>
+            </div>
+            <input type="tel" name="phone" placeholder="Phone">
+            <textarea name="message" placeholder="Message" rows="4"></textarea>
+            <div class="actions"><button class="btn primary" type="submit">Send Message</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="admission" class="section cta">
+      <div class="container text-center">
+        <h2>Ready to join Shafalta?</h2>
+        <p>Complete the online admission form or contact us for assistance.</p>
+        <a class="btn primary" href="#">Online Admission Form</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container grid-4">
+      <div>
+        <h3>Shafalta Coaching</h3>
+        <p>Personalized learning for academic success.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#faculty">Faculty</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>+91 98765 43210<br>info@shafalta.edu</p>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <form><input type="email" placeholder="Email"><button class="btn small" type="submit">Subscribe</button></form>
+      </div>
+    </div>
+    <div class="copyright">&copy; 2026 Shafalta Coaching Center. All rights reserved.</div>
+  </footer>
+
+</div>
+
+</body>
+</html>
